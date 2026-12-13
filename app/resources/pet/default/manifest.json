@@ -1,0 +1,91 @@
+{
+  "format": "snaptrans-pet",
+  "format_version": 1,
+  "id": "builtin_dafeiyu",
+  "name": "大肥鱼",
+  "author": "DaFeiYi",
+  "description": "内置默认电子宠物：蓝鲸女仆「大肥鱼」。基于用户提供的三视图素材制作，含正面/侧面/背面三个视角。",
+  "canvas": {
+    "width": 340,
+    "height": 320
+  },
+  "default_scale": 0.9,
+  "animations": {
+    "idle": {
+      "frames": ["sprites/front.png"],
+      "fps": 1.0,
+      "loop": true
+    },
+    "idle_side": {
+      "frames": ["sprites/side.png"],
+      "fps": 1.0,
+      "loop": true
+    },
+    "idle_back": {
+      "frames": ["sprites/back.png"],
+      "fps": 1.0,
+      "loop": true
+    },
+    "happy": {
+      "frames": ["sprites/front.png"],
+      "fps": 1.0,
+      "loop": true
+    },
+    "drag": {
+      "frames": ["sprites/side.png"],
+      "fps": 1.0,
+      "loop": true
+    },
+    "sleep": {
+      "frames": ["sprites/back.png"],
+      "fps": 1.0,
+      "loop": true
+    },
+    "speak": {
+      "frames": ["sprites/front.png"],
+      "fps": 1.0,
+      "loop": true
+    },
+    "turn": {
+      "frames": [
+        "sprites/front.png",
+        "sprites/side.png",
+        "sprites/back.png",
+        "sprites/side.png",
+        "sprites/front.png"
+      ],
+      "fps": 6.0,
+      "loop": false
+    }
+  },
+  "lines": {
+    "pat": [
+      "嘿嘿，好舒服～",
+      "摸摸头，开心！",
+      "再摸摸嘛～",
+      "今天也要加油翻译哦～"
+    ],
+    "greet": [
+      "你好呀，我是大肥鱼！",
+      "需要翻译就按 Ctrl+Alt+D 叫我～",
+      "今天也要加油哦～"
+    ],
+    "wake": [
+      "唔…醒啦～",
+      "刚才梦到好多鱼～",
+      "有翻译任务吗？我醒着呢！"
+    ],
+    "sleep": [
+      "困了，先睡一会儿…",
+      "Zzz…"
+    ],
+    "translate": [
+      "翻译好啦～",
+      "译文出来咯！",
+      "搞定了，快看看～"
+    ]
+  },
+  "voice": {
+    "note": "预留字段：以后可按形象包绑定专属声线（应用级声线见 app/voice.py）"
+  }
+}

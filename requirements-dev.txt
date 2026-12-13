@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# 开发与本地打包
+pyinstaller==6.22.3
+pytest>=8
